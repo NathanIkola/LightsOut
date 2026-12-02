@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <LightsOut>LightsOut — управление освещением</LightsOut>
+  <LightsOut_Gizmos_KeepOnLabel>Не выключать</LightsOut_Gizmos_KeepOnLabel>
+  <LightsOut_Gizmos_KeepOnTooltip>Не позволять поселенцам выключать этот светильник.</LightsOut_Gizmos_KeepOnTooltip>
+  <LightsOut_InitializingMod>Инициализация LightsOut</LightsOut_InitializingMod>
+  <LightsOut_OnStandby>В режиме ожидания</LightsOut_OnStandby>
+  <LightsOut_Settings_ActivePowerDrawRateLabel>Потребление при работе (%)</LightsOut_Settings_ActivePowerDrawRateLabel>
+  <LightsOut_Settings_ActivePowerDrawRateTooltip>Потребление энергии или другого ресурса при работе в процентах от обычного значения. По умолчанию: 100%. Допустимо 100% и выше.</LightsOut_Settings_ActivePowerDrawRateTooltip>
+  <LightsOut_Settings_AnimalPartyLabel>Животные могут включать свет</LightsOut_Settings_AnimalPartyLabel>
+  <LightsOut_Settings_AnimalPartyTooltip>Животные могут включать и выключать свет, перемещаясь между помещениями.</LightsOut_Settings_AnimalPartyTooltip>
+  <LightsOut_Settings_DebugMessageFilterLabel>Ключи отладочных сообщений</LightsOut_Settings_DebugMessageFilterLabel>
+  <LightsOut_Settings_DebugMessageFilterTooltip>Список ключей отладочных сообщений, которые следует записывать в журнал. Разделяйте ключи пробелами.</LightsOut_Settings_DebugMessageFilterTooltip>
+  <LightsOut_Settings_DebugMessagesLabel>Записывать дополнительные сведения для отладки</LightsOut_Settings_DebugMessagesLabel>
+  <LightsOut_Settings_DebugMessagesTooltip>Записывать в журнал дополнительные отладочные сообщения. Оставьте выключенным, если не занимаетесь отладкой этого мода.</LightsOut_Settings_DebugMessagesTooltip>
+  <LightsOut_Settings_DelaySecondsLabel>Задержка перед выключением света (сек.)</LightsOut_Settings_DelaySecondsLabel>
+  <LightsOut_Settings_DelaySecondsTooltip>Время в секундах между решением поселенца выключить свет и фактическим выключением. Помогает избежать мигания света в помещениях, через которые часто ходят.</LightsOut_Settings_DelaySecondsTooltip>
+  <LightsOut_Settings_EverythingButLightsOutLabel>Выключать свет в пустых помещениях</LightsOut_Settings_EverythingButLightsOutLabel>
+  <LightsOut_Settings_EverythingButLightsOutTooltip>Если выключить эту настройку, мод LightsOut («Свет выключен») превратится в LightsOn («Свет включён»). По умолчанию включено.</LightsOut_Settings_EverythingButLightsOutTooltip>
+  <LightsOut_Settings_LatentPowerDrawRateLabel>Потребление в режиме ожидания (%)</LightsOut_Settings_LatentPowerDrawRateLabel>
+  <LightsOut_Settings_LatentPowerDrawRateTooltip>Потребление энергии или другого ресурса в режиме ожидания в процентах от обычного значения. По умолчанию: 0%. Допустимый диапазон: 0–100%.</LightsOut_Settings_LatentPowerDrawRateTooltip>
+  <LightsOut_Settings_NightLightsLabel>Оставлять свет включённым, когда поселенцы ложатся спать</LightsOut_Settings_NightLightsLabel>
+  <LightsOut_Settings_NightLightsTooltip>Включите, если ваши поселенцы боятся темноты. По умолчанию выключено.</LightsOut_Settings_NightLightsTooltip>
+</LanguageData>
